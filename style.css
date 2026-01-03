@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #222;
+}
+
+.card {
+    height: 550px;
+    width: 400px;
+    color: white;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.search input {
+    width: 250px;
+    height: 50px;
+    border-radius: 48px;
+    border: none;
+    padding: 20px;
+    outline: 0;
+}
+
+.search button {
+    border: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+.search button img {
+    height: 30px;
+    padding-right: 3px;
+}
+
+.wimage {
+    width: 100%;
+}
+
+.wimage img {
+    height: 140px;
+}
+
+.temp {
+    font-size: 40px;
+}
+
+.city {
+    font-size: 30px;
+}
+
+.humidity img {
+    margin-bottom: 14px;
+}
+
+.windspeed img {
+    margin-bottom: 14px;
+}
+
+.details {
+    width: 100%;
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.weather1 {
+    display: none;
+}
+
+.error {
+    font-size: 30px;
+    font-weight: 10px;
+    padding-right: 70px;
+    margin-top: 50px;
+    display: none;
+}
+
+.enter {
+    font-size: 30px;
+    font-weight: 10px;
+    margin-top: 50px;
+    display: none;
+}
